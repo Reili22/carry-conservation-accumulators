@@ -1,0 +1,23 @@
+{
+ "round_4": {
+  "preload": -144,
+  "mse_reset": 2916.0,
+  "area_zero": 185.67,
+  "area_const": 191.52,
+  "delta": 5.850000000000023
+ },
+ "evo_add8u_6QU": {
+  "preload": 935,
+  "mse_reset": 3360.9999999998818,
+  "area_zero": 199.764,
+  "area_const": 188.06400000000002,
+  "delta": -11.699999999999989
+ },
+ "trunc_4": {
+  "preload": 928,
+  "mse_reset": 3376.0,
+  "area_zero": 183.54,
+  "area_const": 183.54,
+  "delta": 0.0
+ }
+}
