@@ -1,0 +1,181 @@
+exact            top1 0.6735 diff +0.00 pp 90%CI [+0.00,+0.00] equiv(+-1pp) True McNemar p 1
+round_5          top1 0.6734 diff -0.01 pp 90%CI [-0.21,+0.19] equiv(+-1pp) True McNemar p 1
+round_6          top1 0.6715 diff -0.20 pp 90%CI [-0.44,+0.04] equiv(+-1pp) True McNemar p 0.19
+round_7          top1 0.6722 diff -0.13 pp 90%CI [-0.44,+0.18] equiv(+-1pp) True McNemar p 0.524
+round_8          top1 0.6564 diff -1.71 pp 90%CI [-2.14,-1.28] equiv(+-1pp) False McNemar p 5.82e-11
+trunc_4          top1 0.6747 diff +0.12 pp 90%CI [-0.11,+0.35] equiv(+-1pp) True McNemar p 0.427
+trunc_6          top1 0.6618 diff -1.17 pp 90%CI [-1.62,-0.72] equiv(+-1pp) False McNemar p 2.65e-05
+trunc_7          top1 0.5943 diff -7.92 pp 90%CI [-8.56,-7.28] equiv(+-1pp) False McNemar p 3.94e-91
+evo_add8u_0E2    top1 0.6732 diff -0.03 pp 90%CI [-0.34,+0.28] equiv(+-1pp) True McNemar p 0.915
+evo_add8u_6QU    top1 0.6757 diff +0.22 pp 90%CI [-0.01,+0.45] equiv(+-1pp) True McNemar p 0.141
+evo_add8u_2LL    top1 0.6734 diff -0.01 pp 90%CI [-0.20,+0.18] equiv(+-1pp) True McNemar p 1
+loa_5            top1 0.6737 diff +0.02 pp 90%CI [-0.16,+0.20] equiv(+-1pp) True McNemar p 0.929
+exact            top1 0.6735 diff +0.00 pp 90%CI [+0.00,+0.00] equiv(+-0pp) True McNemar p 1
+round_5          top1 0.6734 diff -0.01 pp 90%CI [-0.21,+0.19] equiv(+-0pp) True McNemar p 1
+round_6          top1 0.6715 diff -0.20 pp 90%CI [-0.44,+0.04] equiv(+-0pp) True McNemar p 0.19
+round_7          top1 0.6722 diff -0.13 pp 90%CI [-0.44,+0.18] equiv(+-0pp) True McNemar p 0.524
+round_8          top1 0.6564 diff -1.71 pp 90%CI [-2.14,-1.28] equiv(+-0pp) False McNemar p 5.82e-11
+trunc_4          top1 0.6747 diff +0.12 pp 90%CI [-0.11,+0.35] equiv(+-0pp) True McNemar p 0.427
+trunc_6          top1 0.6618 diff -1.17 pp 90%CI [-1.62,-0.72] equiv(+-0pp) False McNemar p 2.65e-05
+trunc_7          top1 0.5943 diff -7.92 pp 90%CI [-8.56,-7.28] equiv(+-0pp) False McNemar p 3.94e-91
+evo_add8u_0E2    top1 0.6732 diff -0.03 pp 90%CI [-0.34,+0.28] equiv(+-0pp) True McNemar p 0.915
+evo_add8u_6QU    top1 0.6757 diff +0.22 pp 90%CI [-0.01,+0.45] equiv(+-0pp) True McNemar p 0.141
+evo_add8u_2LL    top1 0.6734 diff -0.01 pp 90%CI [-0.20,+0.18] equiv(+-0pp) True McNemar p 1
+loa_5            top1 0.6737 diff +0.02 pp 90%CI [-0.16,+0.20] equiv(+-0pp) True McNemar p 0.929
+exact            top1 0.6735 diff +0.00 pp 90%CI [+0.00,+0.00] equiv(+-1pp) True McNemar p 1
+round_5          top1 0.6734 diff -0.01 pp 90%CI [-0.21,+0.19] equiv(+-1pp) True McNemar p 1
+round_6          top1 0.6715 diff -0.20 pp 90%CI [-0.44,+0.04] equiv(+-1pp) True McNemar p 0.19
+round_7          top1 0.6722 diff -0.13 pp 90%CI [-0.44,+0.18] equiv(+-1pp) True McNemar p 0.524
+round_8          top1 0.6564 diff -1.71 pp 90%CI [-2.14,-1.28] equiv(+-1pp) False McNemar p 5.82e-11
+trunc_4          top1 0.6747 diff +0.12 pp 90%CI [-0.11,+0.35] equiv(+-1pp) True McNemar p 0.427
+trunc_6          top1 0.6618 diff -1.17 pp 90%CI [-1.62,-0.72] equiv(+-1pp) False McNemar p 2.65e-05
+trunc_7          top1 0.5943 diff -7.92 pp 90%CI [-8.56,-7.28] equiv(+-1pp) False McNemar p 3.94e-91
+evo_add8u_0E2    top1 0.6732 diff -0.03 pp 90%CI [-0.34,+0.28] equiv(+-1pp) True McNemar p 0.915
+evo_add8u_6QU    top1 0.6757 diff +0.22 pp 90%CI [-0.01,+0.45] equiv(+-1pp) True McNemar p 0.141
+evo_add8u_2LL    top1 0.6734 diff -0.01 pp 90%CI [-0.20,+0.18] equiv(+-1pp) True McNemar p 1
+loa_5            top1 0.6737 diff +0.02 pp 90%CI [-0.16,+0.20] equiv(+-1pp) True McNemar p 0.929
+{
+ "n_designs": 12,
+ "H1": {
+  "agreement": {
+   "evo_add8u_0E2": 0.951,
+   "evo_add8u_6QU": 0.9823,
+   "loa_5": 0.9819
+  },
+  "pass": false
+ },
+ "H2": {
+  "pairs": 209,
+  "median": 0.9367975763285995,
+  "iqr": [
+   0.29937265598808693,
+   0.9934322378983012
+  ],
+  "pass": true
+ },
+ "H2_reset": {
+  "pairs": 209,
+  "median": 0.9267232388889538,
+  "iqr": [
+   0.2918722387194682,
+   0.9852784496547272
+  ],
+  "pass": true,
+  "per_design_median": {
+   "round_5": 0.949961880543859,
+   "round_6": 0.9801571985765523,
+   "round_7": 0.9920329214966328,
+   "round_8": 0.9932948793649712,
+   "trunc_4": 0.25314073658381103,
+   "trunc_6": 0.20759126655869486,
+   "trunc_7": 0.19911855876501403,
+   "evo_add8u_0E2": 0.9920249128540062,
+   "evo_add8u_6QU": 0.2519689568932474,
+   "evo_add8u_2LL": 0.9455413915003975,
+   "loa_5": 0.9499214778169289
+  }
+ },
+ "H3": {
+  "equivalent_1pp": [
+   "evo_add8u_0E2",
+   "evo_add8u_2LL",
+   "evo_add8u_6QU",
+   "exact",
+   "loa_5",
+   "round_5",
+   "round_6",
+   "round_7",
+   "trunc_4"
+  ],
+  "equivalent_0.5pp": [
+   "evo_add8u_0E2",
+   "evo_add8u_2LL",
+   "evo_add8u_6QU",
+   "exact",
+   "loa_5",
+   "round_5",
+   "round_6",
+   "round_7",
+   "trunc_4"
+  ],
+  "diff_pp": {
+   "exact": 0.0,
+   "round_5": -0.01,
+   "round_6": -0.2,
+   "round_7": -0.13,
+   "round_8": -1.71,
+   "trunc_4": 0.12,
+   "trunc_6": -1.17,
+   "trunc_7": -7.92,
+   "evo_add8u_0E2": -0.03,
+   "evo_add8u_6QU": 0.22,
+   "evo_add8u_2LL": -0.01,
+   "loa_5": 0.02
+  },
+  "ci90_pp": {
+   "exact": [
+    0.0,
+    0.0
+   ],
+   "round_5": [
+    -0.21,
+    0.19
+   ],
+   "round_6": [
+    -0.44,
+    0.04
+   ],
+   "round_7": [
+    -0.44,
+    0.18
+   ],
+   "round_8": [
+    -2.14,
+    -1.28
+   ],
+   "trunc_4": [
+    -0.11,
+    0.35
+   ],
+   "trunc_6": [
+    -1.62,
+    -0.72
+   ],
+   "trunc_7": [
+    -8.56,
+    -7.28
+   ],
+   "evo_add8u_0E2": [
+    -0.34,
+    0.28
+   ],
+   "evo_add8u_6QU": [
+    -0.01,
+    0.45
+   ],
+   "evo_add8u_2LL": [
+    -0.2,
+    0.18
+   ],
+   "loa_5": [
+    -0.16,
+    0.2
+   ]
+  }
+ },
+ "top1": {
+  "exact": 0.6735000014305115,
+  "round_5": 0.6733999848365784,
+  "round_6": 0.671500027179718,
+  "round_7": 0.6722000241279602,
+  "round_8": 0.6564000248908997,
+  "trunc_4": 0.6747000217437744,
+  "trunc_6": 0.6618000268936157,
+  "trunc_7": 0.5942999720573425,
+  "evo_add8u_0E2": 0.6732000112533569,
+  "evo_add8u_6QU": 0.6757000088691711,
+  "evo_add8u_2LL": 0.6733999848365784,
+  "loa_5": 0.6736999750137329
+ }
+}
+H4 {'synthesis': ('round_7', []), 'post_route': ('round_7', []), 'pass': True}

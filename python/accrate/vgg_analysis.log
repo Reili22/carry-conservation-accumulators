@@ -1,0 +1,61 @@
+{
+ "float_top1": 0.9229999780654907,
+ "exact_int8_top1": 0.9210000038146973,
+ "n": 1000,
+ "cheapest_within_one_point": "round_8",
+ "cheapest_area_um2": 171.304,
+ "cheapest_approximate_within_one_point": "evo_add8u_0E2",
+ "cheapest_approximate_area_um2": 199.5,
+ "outside_one_point": [
+  "trunc_7",
+  "trunc_8"
+ ],
+ "area_saving_vs_exact": 0.3277609035184793,
+ "twin_agreement_min": 0.992,
+ "twin_agreement_max": 0.999,
+ "spearman_top1_vs_resnet": 0.5238095238095238
+}
+trunc_8            168.1   26.2  -65.9  ResNet-20  37.9
+round_8            171.3   91.6   -0.5  ResNet-20  91.7
+trunc_7            180.3   80.3  -11.8  ResNet-20  90.2
+round_7            183.8   92.6   +0.5  ResNet-20  92.4
+trunc_6            189.4   91.2   -0.9  ResNet-20  92.1
+round_6            195.5   92.1   +0.0  ResNet-20  92.8
+evo_add8u_0E2      199.5   92.3   +0.2  ResNet-20  92.1
+trunc_5            202.7   92.2   +0.1  ResNet-20  92.2
+round_5            206.4   92.2   +0.1  ResNet-20  92.4
+trunc_4            210.9   92.1   +0.0  ResNet-20  92.5
+round_4            212.8   92.2   +0.1  ResNet-20  92.6
+evo_add8u_0TP      214.1   92.2   +0.1  ResNet-20  92.1
+evo_add8u_2LL      216.0   92.3   +0.2  ResNet-20  92.4
+trunc_3            222.9   92.2   +0.1  ResNet-20  92.6
+evo_add8u_0PL      224.2   91.9   -0.2  ResNet-20  92.1
+round_3            225.8   92.2   +0.1  ResNet-20  92.6
+evo_add8u_6QU      228.5   92.0   -0.1  ResNet-20  92.2
+evo_add8u_4M7      231.4   92.2   +0.1  ResNet-20  92.7
+trunc_2            232.2   92.1   +0.0  ResNet-20  92.6
+loawa_4            234.1   92.0   -0.1  ResNet-20  92.2
+round_2            234.9   92.1   +0.0  ResNet-20  92.4
+ama5_4             236.2   92.1   +0.0  ResNet-20  92.4
+eta1_5             236.5   91.9   -0.2  ResNet-20  92.0
+loa_4              236.5   92.1   +0.0  ResNet-20  92.5
+evo_add8u_0NQ      237.8   91.9   -0.2  ResNet-20  92.3
+evo_add8u_6S4      240.2   92.1   +0.0  ResNet-20  92.4
+eta1_4             241.5   92.0   -0.1  ResNet-20  92.2
+evo_add8u_6SM      241.5   92.0   -0.1  ResNet-20  92.6
+loa_5              241.8   92.1   +0.0  ResNet-20  92.3
+trunc_1            242.3   92.0   -0.1  ResNet-20  92.3
+evo_add8u_0NS      243.7   92.2   +0.1  ResNet-20  92.6
+round_1            244.7   92.1   +0.0  ResNet-20  92.7
+ama2_3             247.6   92.1   +0.0  ResNet-20  92.5
+evo_add8u_6MZ      248.4   92.1   +0.0  ResNet-20  92.2
+exact              254.8   92.1   +0.0  ResNet-20  92.3
+twin evo_add8u_6QU   vs trunc_4  agree 0.999
+twin eta1_4          vs trunc_4  agree 0.999
+twin loawa_4         vs trunc_4  agree 0.999
+twin eta1_5          vs trunc_5  agree 0.994
+twin evo_add8u_0E2   vs round_7  agree 0.992
+twin loa_4           vs round_4  agree 0.997
+twin loa_5           vs round_5  agree 0.999
+twin ama5_4          vs round_4  agree 0.995
+twin evo_add8u_0TP   vs trunc_5  agree 0.994

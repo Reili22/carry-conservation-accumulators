@@ -1,0 +1,58 @@
+\begin{longtable}{llcrrrr}
+\caption{Post-route penalties against the cheapest reference with no larger diffusion under the product-residue law: ASAP7 (500~ps) and Nangate45 (1.5~ns), best of four configurations. Negative values are savings.}\label{tab:asap7}\\
+\toprule
+Operands & Design & Carry & \multicolumn{2}{c}{ASAP7 (\%)} & \multicolumn{2}{c}{Nangate45 (\%)} \\
+ & & & Area & Energy & Area & Energy \\
+\midrule
+\endfirsthead
+\caption[]{(continued)}\\
+\toprule
+Operands & Design & Carry & \multicolumn{2}{c}{ASAP7 (\%)} & \multicolumn{2}{c}{Nangate45 (\%)} \\
+ & & & Area & Energy & Area & Energy \\
+\midrule
+\endhead
+Unsigned & \texttt{ama2\_4} & aware & $+2.1$ & $+0.7$ & $+6.5$ & $+9.2$ \\
+Unsigned & \texttt{ama2\_6} & aware & $+14.6$ & $+20.5$ & $+24.9$ & $+16.2$ \\
+Unsigned & \texttt{add12u\_0Z5} & aware & $+18.5$ & $+23.3$ & $+35.2$ & $+29.8$ \\
+Unsigned & \texttt{add12u\_0ZP} & aware & $+11.9$ & $+11.2$ & $+23.6$ & $+13.4$ \\
+Unsigned & \texttt{add12u\_39N} & blind & $+7.4$ & $+2.3$ & $+4.3$ & $+7.0$ \\
+Unsigned & \texttt{add12u\_4TF} & blind & $+10.6$ & $+8.9$ & $+0.0$ & $+0.0$ \\
+Unsigned & \texttt{add16u\_0U8} & blind & $+23.8$ & $+30.1$ & $+48.4$ & $+40.1$ \\
+Unsigned & \texttt{add16u\_15Q} & aware & $+18.4$ & $+6.9$ & $+13.5$ & $+6.6$ \\
+Unsigned & \texttt{add16u\_162} & blind & $+30.6$ & $+20.7$ & $+2.0$ & $-3.5$ \\
+Unsigned & \texttt{add8u\_05G} & blind & $+19.0$ & $+15.1$ & $+3.5$ & $-2.4$ \\
+Unsigned & \texttt{add8u\_0JM} & blind & $+8.8$ & $+11.2$ & $+13.1$ & $+13.0$ \\
+Unsigned & \texttt{add8u\_108} & blind & $+27.3$ & $+12.7$ & $+14.9$ & $+4.8$ \\
+Unsigned & \texttt{add8u\_2LL} & aware & $+5.6$ & $+4.9$ & $+18.1$ & $+6.8$ \\
+Unsigned & \texttt{add8u\_4M7} & aware & $+19.0$ & $+15.0$ & $+11.0$ & $+11.5$ \\
+Unsigned & \texttt{add8u\_6P8} & blind & $+25.3$ & $+17.4$ & $+8.1$ & $+4.1$ \\
+Unsigned & \texttt{add8u\_6PT} & blind & $+13.7$ & $+8.6$ & $-1.4$ & $+0.9$ \\
+Unsigned & \texttt{add8u\_6S4} & aware & $+6.2$ & $-0.4$ & $+9.3$ & $-4.1$ \\
+Unsigned & \texttt{add8u\_6SM} & aware & $+8.2$ & $+3.0$ & $+5.0$ & $-0.4$ \\
+Unsigned & \texttt{loa\_2} & aware & $-1.6$ & $-1.3$ & $-1.3$ & $-2.8$ \\
+Unsigned & \texttt{loa\_8} & aware & $+27.4$ & $+14.9$ & $+20.6$ & $+16.1$ \\
+\multicolumn{3}{l}{Unsigned, median} & $+14.2$ & $+11.2$ & $+10.2$ & $+6.7$ \\
+\midrule
+Signed & \texttt{add12u\_0AZ} & aware & $+8.0$ & $+6.3$ & $+1.3$ & $-1.2$ \\
+Signed & \texttt{add12u\_0UZ} & aware & $+8.4$ & $+7.5$ & $+15.2$ & $+21.8$ \\
+Signed & \texttt{add12u\_0Z5} & aware & $+16.9$ & $+21.4$ & $+24.2$ & $+24.9$ \\
+Signed & \texttt{add12u\_187} & blind & $+19.8$ & $+22.9$ & $+32.7$ & $+34.5$ \\
+Signed & \texttt{add12u\_39N} & blind & $+1.9$ & $+2.4$ & $+0.6$ & $+0.5$ \\
+Signed & \texttt{add12u\_4NT} & aware & $+1.6$ & $+0.0$ & $-3.2$ & $-3.9$ \\
+Signed & \texttt{add12u\_4TF} & blind & $+7.0$ & $+6.1$ & $+9.7$ & $+11.2$ \\
+Signed & \texttt{add16u\_15Q} & aware & $+5.6$ & $+5.5$ & $+17.2$ & $+19.6$ \\
+Signed & \texttt{add8u\_0E2} & blind & $+4.9$ & $+3.5$ & $+6.9$ & $+7.3$ \\
+Signed & \texttt{add8u\_2LL} & aware & $-3.0$ & $+2.2$ & $+3.2$ & $+2.6$ \\
+Signed & \texttt{add8u\_3RE} & aware & $+5.2$ & $+2.0$ & $+12.5$ & $+14.6$ \\
+Signed & \texttt{add8u\_6FT} & blind & $+4.0$ & $+8.2$ & $+8.3$ & $+13.2$ \\
+Signed & \texttt{add8u\_6MZ} & aware & $+3.3$ & $-2.1$ & $+1.6$ & $-1.7$ \\
+Signed & \texttt{add8u\_6QU} & blind & $+6.2$ & $+3.8$ & $+7.1$ & $+9.8$ \\
+Signed & \texttt{add8u\_6S4} & aware & $+0.4$ & $-6.0$ & $+7.0$ & $+0.8$ \\
+Signed & \texttt{add8u\_6TH} & aware & $+6.5$ & $+6.1$ & $+10.5$ & $+10.2$ \\
+Signed & \texttt{loa\_2} & aware & $+21.1$ & $+13.0$ & $+3.4$ & $+1.7$ \\
+Signed & \texttt{loa\_5} & aware & $+10.2$ & $+5.4$ & $+9.6$ & $+6.5$ \\
+Signed & \texttt{loa\_7} & aware & $+14.3$ & $+11.6$ & $+22.1$ & $+21.6$ \\
+Signed & \texttt{loawa\_8} & blind & $+22.6$ & $+18.9$ & $+19.4$ & $+14.3$ \\
+\multicolumn{3}{l}{Signed, median} & $+6.4$ & $+5.8$ & $+8.9$ & $+10.0$ \\
+\bottomrule
+\end{longtable}
